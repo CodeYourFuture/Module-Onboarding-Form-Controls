@@ -31,6 +31,9 @@ body {
   color: var(--ink);
   font: var(--font);
 }
+header {
+  text-align: center;
+}
 a {
   padding: var(--space);
   border: var(--line);
@@ -48,10 +51,16 @@ https://www.w3.org/WAI/tutorials/page-structure/regions/
 main {
   max-width: var(--container);
   margin: 0 auto calc(var(--space) * 4) auto;
+  padding-bottom: 60px;
 }
 footer {
   position: fixed;
+  left: 0;
+  right: 0;
   bottom: 0;
+  padding: 3px var(--space);
+  background: var(--paper);
+  border-top: var(--line);
   text-align: center;
 }
 /* ====== Articles Grid Layout ====
